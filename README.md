@@ -42,3 +42,16 @@ só no pedido de cada avaliação, sem ser salvas junto da API, e não aparecem 
 | 15 | Openverse | Bearer (OAuth) | 12/11/2026 | [visão geral](prints/15-openverse-1-visao-geral.png) · [contrato](prints/15-openverse-2-contrato.png) · [segurança](prints/15-openverse-3-seguranca.png) · [desempenho](prints/15-openverse-4-desempenho.png) |
 | 16 | PayPal Invoicing (sandbox) | Bearer (OAuth) | 12/11/2026 | [visão geral](prints/16-paypal-invoices-1-visao-geral.png) · [contrato](prints/16-paypal-invoices-2-contrato.png) · [segurança](prints/16-paypal-invoices-3-seguranca.png) · [desempenho](prints/16-paypal-invoices-4-desempenho.png) |
 | 17 | CoinCap | Bearer | 12/11/2026 | [visão geral](prints/17-coincap-1-visao-geral.png) · [contrato](prints/17-coincap-2-contrato.png) · [segurança](prints/17-coincap-3-seguranca.png) · [desempenho](prints/17-coincap-4-desempenho.png) |
+
+## Teste de integração contínua
+
+Artefatos das duas execuções do workflow do repositório
+[tcc-ci-teste](https://github.com/guilherme-hap/tcc-ci-teste), feitas em 16/11/2026 com o backend no commit
+[4169b6e](https://github.com/guilherme-hap/tcc-backend/tree/4169b6e3f35b4bdc5db56e6e61fdc8871c407df5). Cada arquivo é o
+artefato `auditoria` baixado do GitHub Actions, sem alteração, com o relatório completo da avaliação do Petstore em JSON
+(`auditoria.json`) e o log do auditor (`auditor/auditor.log`).
+
+| Execução | Nota mínima | Resultado | Artefato |
+|---|---|---|---|
+| [#6](https://github.com/guilherme-hap/tcc-ci-teste/actions/runs/43795463572) | 50 | aprovada | [execucao-6-aprovada.zip](teste-ci/execucao-6-aprovada.zip) |
+| [#7](https://github.com/guilherme-hap/tcc-ci-teste/actions/runs/43795486597) | 100 | reprovada | [execucao-7-reprovada.zip](teste-ci/execucao-7-reprovada.zip) |
